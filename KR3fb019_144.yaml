@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb019/tls/v1/juan/144
+seq: 144
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 算七政交食凌犯法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb019.xml
+hash: sha256:c7d7fa8d839090c9b0b9bf3f3f84d0a0010028caa7bbd47548732e969128f3a8

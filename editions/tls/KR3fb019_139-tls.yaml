@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb019/tls/v1/juan/139
+seq: 139
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 天江第三一八三一南二九五天江第四一八五五南五八五南海第十二一六北八四三糠星二一四六南四一五箕宿第一二六三九南六三三斗宿第二二九一北二二八四箕宿第二二九五六南六三三星紀丑宮十度十分向十度十分等斗宿第二二七南二四斗宿第一五五九南三五五斗宿第四八一南三三一四斗宿第六八三六南六四五三建星第一九一六北一四五四斗宿第五九五六南四三四建星第二一四七北五九四建星第三一二二北一三一四狗西增第三一二一六南二三五狗第二一四三六南一五五
+  hash: sha256:b3410be7297021725481c688a3ac3a5bb3ce550016906e60cc801e433defce93
+metadata:
+  title: 算七政交食凌犯法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb019.xml
+hash: sha256:dd45bf10ce9335fc1d5b8c7537e35e5a748fe37930d548c3cf3c6f0057c7e234

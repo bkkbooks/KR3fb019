@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb019/tls/v1/juan/88
+seq: 88
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 食分推朔望日太陽出入時分法以朔望前後太陽出入時分互相減得較化秒為二率以朔望前相距日為三率二三率相乘又以朔望前後相距日數為一率除之其所得之商數為四率仍以六十歸之為分加減於朔望前日出日入時分內即所求也
+  hash: sha256:553ad15ea858a5b6d15e40f0ac517397ec22f1aa1e43254dfbf647377ba74937
+metadata:
+  title: 算七政交食凌犯法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb019.xml
+hash: sha256:cec0b309c63eb6681041b4ff996a7499b37617209628f51579c0e95b825b5c70

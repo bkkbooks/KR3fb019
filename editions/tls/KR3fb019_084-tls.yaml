@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb019/tls/v1/juan/84
+seq: 84
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 之得各總時日距限同前日距限法限距地高同前限距地高法赤道緯書前赤道緯日距地高用本定時與十二時相減餘數化刻入六卷高弧表內察之月高下差同前月高下差法兩圈交角同前兩圈交角法時差同前時差法視行月實行內減兩求之時差即兩求之視行不拘東西同是一法前時真時與中限時互相減餘數即前時餘行前時化秒與本視行化秒相乘三千六百秒除之得數寄左又置日食月行減去一分內減寄左餘為餘行後時餘行化秒用三千六百乘之以本視行化秒除之即得全時前時後時相加即得
+  hash: sha256:fb5a9dc9bb63ab384e29a1aeb676d0a579b88445025fd10ca09b37e8996b8212
+metadata:
+  title: 算七政交食凌犯法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb019.xml
+hash: sha256:053e9a76a1eed0d7e453989394a79b44eb543cab6434018dca05ffc620d6276e

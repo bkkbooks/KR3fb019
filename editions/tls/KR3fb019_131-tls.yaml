@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb019/tls/v1/juan/131
+seq: 131
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 上將一四二八北一四四明堂南增第四一七一二南七三九四明堂第一一七一六南三三五內屏第一一九三北六七三內屏第二一九五二北四三七五明堂第三二九南五四一五明堂第二二四六南三三四右執法星二二五一北四三三內屏第四二三一七北六一五內屏第三二三二六北八三四五壽星辰九宮十度十分向十度十分等左執法星三五北一二五四東上相五五五北二五三東次相七一四北八四一三進賢南增第二七五七南三二五五進賢第三一一五八南三二二五平道第一一三五六北一四五四進賢第四一五二七南三一三五
+  hash: sha256:8ab6fccc75b882d772111066d8edc54edf501eed8491427080f0d83e28a47db7
+metadata:
+  title: 算七政交食凌犯法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb019.xml
+hash: sha256:843e6f62ac5eeb27079b005f94ce42efa2542d13f765b6a2fdfc9fd67b0faf91

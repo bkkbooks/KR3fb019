@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb019/tls/v1/juan/102
+seq: 102
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 六七屬最高又以月實引定宮十五度進一宮以月距黃緯定表上數縱橫相遇即得初虧距分食既距分初虧時刻置視望內減去初虧距分即初虧時刻復圓時刻置視望內加初虧距分即復圓時刻總時復圓時刻辦減闔初虧時刻即總時食既時刻置視望內減去食既距分即食既時刻生光時刻置視望內加食既距分即生光時刻月食論可乘者宮十五度內五宮十五度外六宮十五度內十一宮十五度外以上平交周宮十三度內五宮十七度外六宮十三度內十一宮十七度外以上實交周
+  hash: sha256:c279559df58370cbe6acf5c733afad7bda473e7c424c997d10ca9b8ca17a7453
+metadata:
+  title: 算七政交食凌犯法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb019.xml
+hash: sha256:5a3dfa6745482d7ae02293ac66a1129112d5ff0dbc2c05198d83dc18e0ae8b85

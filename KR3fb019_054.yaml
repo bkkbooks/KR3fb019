@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb019/tls/v1/juan/54
+seq: 54
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 宋五星衝伏時刻之法衝者係星與太陽相對之六宮伏者星與太陽同宮同度之謂也將太陽本日之經度與次日太陽之經度相減得數存之又以某星本日之經度與次日某星之經度相減得數與存之之數相減若係退行者則相加得數為一率以二十四小時為二率再將太陽本日之經度與某星本日之經度相減得數為三率用二率與三率相乘以一率除之得四率即是伏之時刻若求衝則本日與次日太陽經度內加六宮餘照前法同
+  hash: sha256:57824c2ee96e8c67f2126258e2d1fac75b6f516de747306ef428d7895539e768
+metadata:
+  title: 算七政交食凌犯法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb019.xml
+hash: sha256:2068e95596833b6bf39b3578ba6da70a053a855fd08711fd5147718dba43a14b

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb019/tls/v1/juan/38
+seq: 38
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 北在後六宮者係南如北則緯限有加減分如南者則無加減分緯二十四中分緯限滿三十秒進一分用相乘得數以六十歸之得數為緯寫於緯之格內其南北亦寫於緯格之傍正球升度二十五以視經宮度分察正球升度表新表一卷內察直行以視緯察上橫行縱橫相遇得數寫於正球升度格內斜球升度二十六以視經宮度分察斜球升度表新表二卷內察直行以視緯察上橫行縱橫相遇得數寫於斜球升度格內加減時數二十七將正球升度之數與斜球升度之數相減得數變時寫於加減時數格內其本星出入并在天中照依太陰同法
+  hash: sha256:6a16a077d4dad6d7db3b2b0b3f45daea78675722880ec3d19329d5491cf6e5c0
+metadata:
+  title: 算七政交食凌犯法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb019.xml
+hash: sha256:5049d14ea15013f45c6b1b52babd5eb663c63e15b0ba7c9f9f79bedfc9f042a3

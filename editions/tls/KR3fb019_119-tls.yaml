@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb019/tls/v1/juan/119
+seq: 119
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 大梁酉四宮十度十分向十度十分等天囷第六三一三南五三二等婁宿第三三二五北九五七三天囷第七四九南九一三四天囷第四七一六南五三六四天囷第三一五南七五四左更東增第六一四一六北四九五天陰第一一六三六北一四七五天癝第四一六五五南九二三四天癝第三一七三七南八五四天陰第二一七四三北二五五天癝第一一九九南五五七五天癝第六二三五南八四一五昴宿第一二四五七北四一三昴宿第五二五三四北四三天癝第增八二五三八南四三一四畢宿第六二六三南八三四月星二九一北一一二五
+  hash: sha256:fcc8ec9a71e292824cf3ce973c4a4465c5ba2c5da6fd0584118a70507e7bca4b
+metadata:
+  title: 算七政交食凌犯法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb019.xml
+hash: sha256:ff0e0d0af795bf25d76f89d5a59f700b4564fb0a93edce0adc59dcc3c5235382

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb019/tls/v1/juan/121
+seq: 121
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 實沈申五宮十度分向十度十分等天節第三三二南六三三五礪石第一一五北七五五五畢宿第二一三二南五四七五畢宿第三二三六南四二三天節第一三一南六五七五天節第四三一八南八四一五畢宿第四三四一南五五三四礪石內增第四三四五北五四六五礪石第三三五三北三五七五天街第一三五七北三五四畢宿第一四一二南二三七三天街北增第三四一三北一四五天節第二四四七南七五五天節第五五二八南九三二五畢宿第五五三二南五三一一附耳六一四南六一八五諸王第四七五四北四五
+  hash: sha256:d03d0967057e3c5aa03e9eadca3c6b9ecbd0d8e87e33ff06857a232040b68d45
+metadata:
+  title: 算七政交食凌犯法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb019.xml
+hash: sha256:bebec7e7e5c7d18433a9ac42df1bccb4d862a0764763ff697ed8573655099a53

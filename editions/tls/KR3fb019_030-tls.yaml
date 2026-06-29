@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb019/tls/v1/juan/30
+seq: 30
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 以視緯察上橫行縱橫相遇得數寫於斜球升度格內加減時數十九將正球升度之數與斜球升度之數相減得數變時寫於加減時數格內其本星出入并在天中照依太陰同法
+  hash: sha256:7ad1d114d18325c678953fc0362f36c2c245510069ef4bb0beca2a7dc1860f68
+metadata:
+  title: 算七政交食凌犯法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb019.xml
+hash: sha256:5613da5fb3a79d01b92865a43f15eb758ed46f05dd5662c8ebf7c07fc551d1d7
