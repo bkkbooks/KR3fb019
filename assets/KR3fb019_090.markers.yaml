@@ -7,7 +7,6 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KX_2_dup45, _xml_error: duplicate-id, _xml_original_id: KX_2}
   - {type: 'tls:seg', offset: 5, content: '', id: KR3fb019_tls_001-p45.s3}
   - {type: line-break, offset: 5, content: '', id: KX_3_dup45, _xml_error: duplicate-id, _xml_original_id: KX_3}
-  - {type: substitution, offset: 13, original: 恒, replacement: 恆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4383}}
   - {type: 'tls:seg', offset: 28, content: '', id: KR3fb019_tls_001-p45.s4}
   - {type: line-break, offset: 28, content: '', id: KX_4_dup45, _xml_error: duplicate-id, _xml_original_id: KX_4}
   - {type: 'tls:seg', offset: 51, content: '', id: KR3fb019_tls_001-p45.s5.1}
@@ -20,7 +19,6 @@ markers:
   - {type: line-break, offset: 83, content: '', id: KR3fb019_tls_090-bkklb2}
   - {type: 'tls:seg-end', offset: 85, content: '', id: KR3fb019_tls_001-p45.s6.1_end, seg_type: comm}
   - {type: 'tls:seg', offset: 85, content: '', id: KR3fb019_tls_001-p45.s6.2}
-  - {type: substitution, offset: 93, original: 两, replacement: 兩, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0317}}
   - {type: 'tls:seg-start', offset: 99, content: '', id: KR3fb019_tls_001-p45.s6.3, seg_type: comm, member_ids: [KR3fb019_tls_001-p45.s6.3, KR3fb019_tls_001-p45.s7.1]}
   - {type: 'tls:seg', offset: 99, content: '', id: KR3fb019_tls_001-p45.s6.3}
   - {type: line-break, offset: 106, content: '', id: KR3fb019_tls_090-bkklb3}
@@ -70,4 +68,4 @@ markers:
   - {type: 'tls:seg', offset: 302, content: '', id: KR3fb019_tls_001-p45.s19}
   - {type: line-break, offset: 302, content: '', id: KX_19_dup38, _xml_error: duplicate-id, _xml_original_id: KX_19}
   back: []
-hash: sha256:5c1d1858e0b4c176031d73cca32ed2ef25d33b038f2dbba22fb8d491bf013cdb
+hash: sha256:57cabc79cfa6ea00c3c7f278a5af7257ef99a14c8e3bf46ac3031a607f6ac9ac
