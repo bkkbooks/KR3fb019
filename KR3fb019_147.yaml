@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 壘壁陣第十二四四一南二三四天倉第一二六四二南一一三霹靂第五二八二一北六二四五
-  hash: sha256:adf6a8ed8419c2ba7add8a6da026bf6e264429781cfa573fe7e4a3e10ba8d9c0
+  text: 壘壁陳第十二四四一南二三四天倉第一二六四二南一一三霹靂第五二八二一北六二四五
+  hash: sha256:d5c910c720c978f4c3748b73c586ea8f3967a101d66126562e5a64dc4dab7aab
 metadata:
   title: 算七政交食凌犯法
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fb019.xml
-hash: sha256:e0af08978586e35abeb2ef4500e881786c7f4b9c6897574dfeca96ab72b99e3e
+hash: sha256:9bd90ef2c9e57f45dcce68e1e7b09ce9d97a62dc4704d7bb2085a85d3af593b4

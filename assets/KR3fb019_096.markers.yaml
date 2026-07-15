@@ -79,5 +79,7 @@ markers:
   - {type: 'tls:seg', offset: 294, content: '', id: KR3fb019_tls_001-p48.s19.2}
   - {type: 'tls:seg-start', offset: 304, content: '', id: KR3fb019_tls_001-p48.s19.3, seg_type: comm, member_ids: [KR3fb019_tls_001-p48.s19.3, KR3fb019_tls_001-p49.s1.1]}
   - {type: 'tls:seg', offset: 304, content: '', id: KR3fb019_tls_001-p48.s19.3}
+  - {type: substitution, offset: 304, original: 记, replacement: 記, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16291}}
+  - {type: substitution, offset: 305, original: 写, replacement: 寫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16285}}
   back: []
-hash: sha256:1e7c28fcec255af1a65c85503ee8cf904252a83298c018f27b21067ae8caac36
+hash: sha256:4abcfce32a93b7e3fcf6f5ae06f348700ab92657f1a4d28be13d9cce8fc4f8d8
